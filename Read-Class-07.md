@@ -14,12 +14,10 @@ What is SFTP?
 * SFTP (SSH File Transfer Protocol) is a secure file transfer protocol.
 
 What is Windows Remote Desktop Connection?
-* 
-
+* Windows Remote Desktop Connection tool gives users the ability to connect to a remote Windows PC or server over the internet or on a local network, giving them full access to the tools and software installed on it
 
 What is RDP?
-* 
-
+* Remote Desktop Protocol allows remote users to see and use Windows on a device in another location.
 
 What is the RDP port number?
-* 
+* Port 3389
