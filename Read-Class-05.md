@@ -20,4 +20,5 @@ What are relative and absolute paths? What is special about starting with a ~ (t
 [~/ Use](https://twiki.org/cgi-bin/view/Wikilearn/TildeSlash)
 
 Explain what Linux is, using anything except English.
-* ![Linux Meme](https://www.google.com/imgres?imgurl=https%3A%2F%2Fpreview.redd.it%2Faryo9p0vt4p71.png%3Fauto%3Dwebp%26s%3D96c1c5401079e6e467837b2454a542b890e8fff0&imgrefurl=https%3A%2F%2Fwww.reddit.com%2Fr%2Flinuxmemes%2Fcomments%2Fpthljj%2Fsaw_this_meme_here_and_simply_had_to_fix_it%2F&tbnid=dSWhwUKAMaumzM&vet=12ahUKEwjk3M3nluf8AhVkK0QIHc3XAyQQMygBegUIARDDAQ..i&docid=UE7r95MW_KjVBM&w=460&h=610&q=linux%20meme&client=safari&ved=2ahUKEwjk3M3nluf8AhVkK0QIHc3XAyQQMygBegUIARDDAQ)
+
+*[Linux Meme](https://www.memedroid.com/memes/detail/3793677)
